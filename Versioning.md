@@ -11,16 +11,16 @@ The latter class of significant change may therefore be taken to mean a change a
 The system may impose further, localised conditions on the significance of changes to markup beyond those detailed above, as required. These will not be part of the core versioning functionality and will be configured as needed.
 
 ### API
-`{$content-item}`
+`{$content-item}/`
 
-`~versions` retrieves the available versions of a given item of content
+`~versions` retrieves the URLs of the available versions of a given item of content [format?]
 
 `~versions/latest` retrieves the latest version
 
 `~versions/{$version-number}` retrieves a version by number
 
-`~versions/before/{$date}` retrieves any version(s) before a given (ISO 8601) date
+`~versions/before/{$date}` retrieves any version(s) before a given (ISO 8601) date [format?]
 
-`~versions/after/{$date}` retrieves any version(s) after a given date
+`~versions/after/{$date}` retrieves any version(s) after a given date [format?]
 
-`~versions/between/{$from-date}/{$to-date}` retrieves any version(s) between the given date range
+`~versions/between/{$from-date}/{$to-date}` retrieves any version(s) between the given date range [format?]
