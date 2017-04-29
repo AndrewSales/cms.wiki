@@ -15,7 +15,7 @@ The system may impose further, localised conditions on the significance of chang
 
 `~versions` retrieves the URLs of the available versions of a given item of content [format?]
 
-`~versions/latest` retrieves the latest version
+`~versions/last` retrieves the latest version
 
 `~versions/{$version-number}` retrieves a version by number
 
